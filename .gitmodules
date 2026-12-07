@@ -1,0 +1,6 @@
+[submodule "TeamOS-Backend"]
+	path = TeamOS-Backend
+	url = https://github.com/abhishek-68/TeamOS-Backend.git
+[submodule "TeamOS-Frontend"]
+	path = TeamOS-Frontend
+	url = https://github.com/abhishek-68/TeamOS-Frontend.git
